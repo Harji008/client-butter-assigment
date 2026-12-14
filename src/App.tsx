@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './App.css';
-const API_BASE_URL = 'http://localhost:4000';
+const API_BASE_URL = 'https://server-butter-assigment.vercel.app';
 const EMAIL_SUCCESS_MESSAGE = 'Email sent successfully';
 const ERROR_FETCHING_STATES = 'Error fetching states';
 
