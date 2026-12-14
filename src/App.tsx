@@ -12,7 +12,6 @@ interface StatesResponse {
 function App() {
   const [searchTerm, setSearchTerm] = useState('');
   const [statesList, setStatesList] = useState<string[]>([]);
-  const [selectedState, setSelectedState] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [success, setSuccess] = useState<string | null>(null);
   
@@ -30,7 +29,6 @@ function App() {
 
   // Handle state selection from the dropdown
   const handleStateSelect = async (selectedState: string) => {
-    setSelectedState(selectedState);
     await sendEmailOnStateSelection(selectedState);
   }
 
